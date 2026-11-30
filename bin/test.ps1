@@ -76,16 +76,12 @@ function Restore-Exercises($Exercises) {
     }
 }
 
-function Parse-Test-Dlls {
-    Select-String -Path "msbuild.log" -Pattern " -> (.+)" -AllMatches
-    | Select-Object -ExpandProperty Matches
-    | ForEach-Object { $_.Groups[1].Value }
-}
-
 function Run-Tests($Path) {
+    $target = if ($Path.EndsWith(".slnx")) { "--solution" } else { "--project" }
+
     & dotnet restore --verbosity quiet --locked-mode $Path
-    & dotnet build   --verbosity quiet --no-restore $Path /flp:v=minimal
-    & dotnet vstest  --logger:"console;verbosity=quiet" --parallel $(Parse-Test-Dlls)
+    & dotnet build   --verbosity quiet --no-restore $Path
+    & dotnet test    --no-build --no-progress $target $Path
 }
 
 function Find-Exercise-Path($Exercise, $Exercises) {
