@@ -4,6 +4,10 @@
     "description": "object-equals"
   },
   {
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.object.referenceequals",
+    "description": "object-referenceequals"
+  },
+  {
     "url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/operator-overloading",
     "description": "operator-overloading"
   },
