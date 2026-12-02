@@ -62,7 +62,7 @@ ReferenceEquals(winA, winC);
   A derived class can call the base classe's `Equals()` and then add its own test.
 - Do not use `==` unless you have [overloaded][operator-overloading] the `==` operator, as well as the `Equals()` method in your class (see the `operator-overloading` exercise) or you care only that the references are equal.
 - Equality tests in [`struct`s][struct] are dealt with in the `structs` exercise.
-- Equality of [`tuple`s][tuples-equality] is dealt with in the `tuples` exercise.
+- Equality of [`tuple`s][tuple-equality] is dealt with in the `tuples` exercise.
 - Many developers rely on their IDEs to provide implementation of equality methods as these take care of all the minutiae of equality.
   For instance, JetBrains' RIDER (v 2020.1) generates the following equality methods for a class:
 
@@ -157,23 +157,23 @@ This is discussed in the _about.md_ document for the `floating-point-numbers` co
 This [article][so-equals-inheritance] shows some of the decisions that have to be made with regard to equality and inheritance.
 They will only concern you if you are manipulating instances of a class and a derived class and need to test the equality between the two.
 
-[equality]: https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/statements-expressions-operators/equality-comparisons
-[equatable]: https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/statements-expressions-operators/how-to-define-value-equality-for-a-type
-[equality-comparer]: https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.iequalitycomparer-1
-[hash-set]: https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.hashset-1
-[hash-code]: https://docs.microsoft.com/en-us/dotnet/api/system.hashcode
-[get-hash-code]: https://docs.microsoft.com/en-us/dotnet/api/system.object.gethashcode
-[delegate-equality]: https://docs.microsoft.com/en-us/dotnet/api/system.delegate.equals
-[sequence-equal]: https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.sequenceequal?redirectedfrom=MSDN&view=netcore-3.1#System_Linq_Enumerable_SequenceEqual__1_System_Collections_Generic_IEnumerable___0__System_Collections_Generic_IEnumerable___0__
-[linq]: https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/linq/
+[equality]: https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/expressions/equality
+[equatable]: https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/expressions/equality#types-can-define-different-equality-semantics
+[equality-comparer]: https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.iequalitycomparer-1
+[hash-set]: https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.hashset-1
+[hash-code]: https://learn.microsoft.com/en-us/dotnet/api/system.hashcode
+[get-hash-code]: https://learn.microsoft.com/en-us/dotnet/api/system.object.gethashcode
+[delegate-equality]: https://learn.microsoft.com/en-us/dotnet/api/system.delegate.equals
+[sequence-equal]: https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.sequenceequal
+[linq]: https://learn.microsoft.com/en-us/dotnet/csharp/linq/
 [0.30000000000000004.com]: https://0.30000000000000004.com/
 [so-equals-inheritance]: https://stackoverflow.com/questions/22154799/equals-method-inheritance-confusion
-[object-equals]: https://docs.microsoft.com/en-us/dotnet/api/system.object.equals
+[object-equals]: https://learn.microsoft.com/en-us/dotnet/api/system.object.equals
 [so-hashcode-equals]: https://stackoverflow.com/questions/371328/why-is-it-important-to-override-gethashcode-when-equals-method-is-overridden
-[operator-overloading]: https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/operator-overloading
-[dictionary]: https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2
+[operator-overloading]: https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/operator-overloading
+[dictionary]: https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2
 [wiki-hash]: https://en.wikipedia.org/wiki/Hash_function
-[hash-code-combine]: https://docs.microsoft.com/en-us/dotnet/api/system.hashcode.combine
+[hash-code-combine]: https://learn.microsoft.com/en-us/dotnet/api/system.hashcode.combine
 [wiki-immutable]: https://en.wikipedia.org/wiki/Immutable_object
-[struct]: https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/struct
-[tuples-equality]: https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/proposals/csharp-7.3/tuple-equality
+[struct]: https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/struct
+[tuple-equality]: https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-tuples#tuple-equality

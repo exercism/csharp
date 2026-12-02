@@ -1,38 +1,38 @@
 [
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.object.equals?view=netcore-3.1#System_Object_Equals_System_Object_",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)",
     "description": "object-equals"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/operator-overloading",
+    "url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/operator-overloading",
     "description": "operator-overloading"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/struct",
+    "url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/struct",
     "description": "struct"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/proposals/csharp-7.3/tuple-equality",
-    "description": "tuples-equality"
+    "url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-tuples#tuple-equality",
+    "description": "tuple-equality"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.delegate.equals?view=netcore-3.1",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.delegate.equals",
     "description": "delegate-equality"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/linq/",
+    "url": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/",
     "description": "linq"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.sequenceequal?redirectedfrom=MSDN\u0026view=netcore-3.1#System_Linq_Enumerable_SequenceEqual__1_System_Collections_Generic_IEnumerable___0__System_Collections_Generic_IEnumerable___0__",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.sequenceequal",
     "description": "sequence-equal"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2?view=netcore-3.1",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2",
     "description": "dictionary"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.hashset-1?view=netcore-3.1",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.hashset-1",
     "description": "hash-set"
   },
   {
@@ -40,7 +40,7 @@
     "description": "wiki-hash"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.hashcode.combine?view=netcore-3.1",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.hashcode.combine",
     "description": "hash-code-combine"
   },
   {
@@ -56,15 +56,15 @@
     "description": "so-equals-inheritance"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/statements-expressions-operators/equality-comparisons",
+    "url": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/expressions/equality",
     "description": "equality"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.hashcode?view=netcore-3.1",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.hashcode",
     "description": "hash-code"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.object.gethashcode?view=netcore-3.1",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.object.gethashcode",
     "description": "get-hash-code"
   }
 ]
