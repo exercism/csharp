@@ -6,17 +6,17 @@ The coding exercise illustrates a number of properties of equality in C#:
 
 ### Topics covered by the coding exercise
 
-- Simple types (strings and primitives) are typically tested for equality with the `==` and `!=`.
-  This is considered more idiomatic than using the [`Equals()`][object-equals] method which is also available with these types.
-  Java programmers should be alert, when dealing with strings, to the fact that `==` compares by value in C# but by reference in Java when returning to their former language.
-- Reference types (Instances of classes) are compared using the `Equals()` method inherited from `object`.
-  If your goal with the equality test is to ensure that two objects are the exact same instance then relying on `object`'s implementation will suffice.
-  If not, you need to override `object.Equals()`.
-- If you know that all the instances of your class are created in one place, say characters in some game or simulation then reference equality is sufficient.
-  However, it is likely that multiple instances of the same real-world entity will be created (for example, from a database, by user input, via a web request).
+- Simple types (strings and primitives) are typically tested for equality with the `==` and `!=` operators.
+  This is considered more idiomatic than using the [`Equals()`][object-equals] method, which is also available with these types.
+  Java programmers should be alert to the fact that `==` compares strings by value in C#, but by reference in Java.
+- Reference types (instances of classes) are compared using the `Equals()` method inherited from `Object`.
+  If your goal with the equality test is to ensure that two objects are the exact same instance, then relying on `Object`'s implementation will suffice.
+  If not, you need to override `Object.Equals()`.
+- If you know that all the instances of your class are created in one place, say characters in some game or simulation, then reference equality is sufficient.
+  However, it is likely that multiple instances of the same real-world entity will be created (for example, from a database, by user input, or via a web request).
   In this case values that uniquely identify the entity must be tested for equality.
   Therefore `Equals()` must be overridden.
-- An overridden `Equals()` will contain equality tests on members of simple types using `==` and reference types with recursive calls to `Equals()`.
+- An overridden `Equals()` method will contain equality tests on members of simple types using `==` and reference types with recursive calls to `Equals()`.
 
 ```csharp
 class StatusBar
@@ -40,10 +40,9 @@ class Window
         return title == (other as Window).title && statusBar.Equals((other as Window).statusBar);
     }
 }
-
 ```
 
-- The static method `object.ReferenceEquals()` is used to compare two objects to detect if they are one and the same instance.
+- The static method `Object.ReferenceEquals()` is used to compare two objects to detect if they are one and the same instance.
   This provides clarity and is a necessity where `Equals()` and `==` have been overridden/overloaded.
 
 ```csharp
@@ -58,12 +57,12 @@ ReferenceEquals(winA, winC);
 
 ### Ancillary topics
 
-- In addition to `public override bool Equals(object obj)` IDEs typically generate the overload `protected bool Equals(FacialFeatures other)` for use when inheritance is involved.
-  A derived class can call the base classe's `Equals()` and then add its own test.
-- Do not use `==` unless you have [overloaded][operator-overloading] the `==` operator, as well as the `Equals()` method in your class (see the `operator-overloading` exercise) or you care only that the references are equal.
-- Equality tests in [`struct`s][struct] are dealt with in the `structs` exercise.
-- Equality of [`tuple`s][tuple-equality] is dealt with in the `tuples` exercise.
-- Many developers rely on their IDEs to provide implementation of equality methods as these take care of all the minutiae of equality.
+- In addition to `public override bool Equals(object obj)`, IDEs typically generate the overload `protected bool Equals(FacialFeatures other)` for use when inheritance is involved.
+  A derived class can call the base class's `Equals()` and then add its own test.
+- Do not use `==` unless you have [overloaded][operator-overloading] the `==` operator, as well as the `Equals()` method in your class (see the [`operator-overloading` exercise][operator-overloading-exercise]), or if you care only that the references are equal.
+- Equality tests in [`struct`s][struct] are dealt with in the [`structs` exercise][structs-exercise].
+- Equality of [`tuple`s][tuple-equality] is dealt with in the [`tuples` exercise][tuples-exercise].
+- Many developers rely on their IDEs to provide implementation of equality methods, as these take care of all the minutiae of equality.
   For instance, JetBrains' RIDER (v 2020.1) generates the following equality methods for a class:
 
 ```csharp
@@ -85,23 +84,24 @@ public override bool Equals(object obj)
   That code is generally bullet-proof against nulls and mistyped objects and fairly well optimized.
 - Tests for the equality of [delegates][delegate-equality] is not specifically discussed in the exercise.
 - There are no built in equality tests for arrays nor most collections.
-  [LINQ][linq] (discussed in later exercises) provides [`SequenceEquals()`][sequence-equal] but in the absence of LINQ it is a matter of iterating through both collections and comparing items individually.
-- For a discussion of how to use `==` and `!=` with your own classes see the `operator-overloading` exercise.
+  [LINQ][linq] (discussed in later exercises) provides [`SequenceEquals()`][sequence-equal], but in the absence of LINQ, it is a matter of iterating through both collections and comparing items individually.
+- For a discussion of how to use `==` and `!=` with your own classes, see the [`operator-overloading` exercise][operator-overloading-exercise].
 
-### `Object.GetHashCode()`
+## `Object.GetHashCode()`
 
-- [`object.GetHashCode()`][get-hash-code] returns a hash code in the form of a 32 bit integer.
+- [`Object.GetHashCode()`][get-hash-code] returns a hash code in the form of a 32 bit integer.
   The hash code is used by dictionary and set classes such as [`Dictionary<T>`][dictionary] and [`HashSet<T>`][hash-set] to store and retrieve objects in a performant manner.
-  In the case of dictionaries the [hashing][wiki-hash] relates to the keys.
-- There is an expectation amongst C# developers that if you override `Equals()` you will also override `GetHashCode()`.
-  There is a relationship between `Equals()` and `GetHashCode()` that must hold true for correct behavior of dictionary and hash set classes and any others that use a hash code.
+  In the case of dictionaries, the [hashing][wiki-hash] relates to the keys.
+- There is an expectation amongst C# developers that if you override `Equals()`, you will also override `GetHashCode()`.
+  There is a relationship between `Equals()` and `GetHashCode()` that must hold true for correct behavior of dictionary and hash set classes, and any others that use a hash code.
   You are expected to implement the method so that no traps are laid for maintainers who might add a hash code based collection at a later time.
-- The relationship between hash code and equality is that if two objects are equal (`Equal()` returns true) then `GetHashCode()` for the two objects must return the same value.
+  (See [this article][so-hashcode-equals] for more information.)
+- The relationship between hash codes and equality is that if two objects are equal (`Equal()` returns true), then `GetHashCode()` for the two objects must return the same value.
   This does not apply in the reverse direction.
   It is not symmetrical.
   Picture a lookup function that first goes to a "bucket" based on the hash code and then picks out the particular item using the equality test.
-- The easiest way to create a hashcode is to call [`HashCode.Combine()`][hash-code-combine] passing in the values used in the equality test (or a subset).
-  Bear in mind the more information you provide to `Combine()` the more performant the hash implementation is likely to be.
+- The easiest way to create a hashcode is to call [`HashCode.Combine()`][hash-code-combine], passing in the values used in the equality test (or a subset of them).
+  Bear in mind the more information you provide to `Combine()`, the more performant the hash implementation is likely to be.
 
 ```csharp
 public class Assessment
@@ -116,64 +116,63 @@ public class Assessment
 }
 ```
 
-- The values used in the equality test must be stable while the hashed collection is in use.
-  If you add an object to the collection with one set of values and then change those values the hash code will no longer point to the correct "bucket".
-  In practice this means that the object should be [immutable][wiki-immutable].
+- The values used in the equality test must be stable while an instance is in a hashed collection that is in use.
+  If you add an object to the collection with one set of values and then change those values, the hash code will no longer point to the correct "bucket".
+  In practice, this means that the object should be [immutable][wiki-immutable].
   Other approaches run the risk of creating gotchas for maintainers.
   Immutability is discussed in other exercises.
-- It is possible that you can design a better hashcode than that produced by the library routines but either it's because you have a detailed understanding of the data's characteristics or because it is a very simple collection where values can be used directly without hashing.
+- It is possible that you can design a better hashcode than what produced by the library routines, but either it's because you have a detailed understanding of the data's characteristics, or because it is a very simple collection where values can be used directly without hashing.
   It may not be worth the extra effort.
 
 ### Performance Enhancements
 
-To improve performance slightly, especially where objects belong to collections you can add an overloaded member `public bool Equals(T other)`.
+To improve performance slightly, especially where objects belong to collections, you can add an overloaded member `public bool Equals(T other)`.
 
-This will save a certain amount of type checking for reference types and will save a boxing step for value types as they will not need to be converted to an object (boxed) as an argument to `public override bool Equals(object other)`.
+This will save a certain amount of type checking for reference types and will save a boxing step for value types, as they will not need to be converted to an object (boxed) as an argument to `public override bool Equals(object other)`.
 
-If you add the interface `IEquatable<T>` to your class this will require the overload to be implemented.
-Unless your code contains routines that take objects of type `IEquatable<T>` (and presumably do something interesting relating to equality irrespective of the implementing class) there is really no other compelling to include the interface.
+If you add the interface `IEquatable<T>` to your class, this will require the overload to be implemented.
+Unless your code contains routines that take objects of type `IEquatable<T>` (and presumably do something interesting relating to equality irrespective of the implementing class), there is really no other compelling reason to include the interface.
 
-### `IEqualityComparer<T>`
+## `IEqualityComparer<T>`
 
-If you have a class that can be uniquely identified in two different ways, say a `Person` class that has a SSID and a unique email address then .NET provides a means to allow two different collections to use different hash-code and equality tests.
-Each can have an different implementation of `IEqualityComparer<T>` with its own an `Equals()` and a `GetHashCode()` method.
+If you have a class that can be uniquely identified in two different ways, say a `Person` class that has a SSID and a unique email address, then .NET provides a means to allow two different collections to use different hash-code and equality tests.
+Each can have an different implementation of `IEqualityComparer<T>`, with its own `Equals()` and `GetHashCode()` methods.
 You can have a dictionary keyed on SSID and another keyed on email address.
 
-Where `IEqualityComparer<T>` is in play you would typically still override `Equals()` and `GetHashCode()` on your item class to avoid problems outside the collection classes.
+Where `IEqualityComparer<T>` is in play, you would typically still override `Equals()` and `GetHashCode()` on your item class to avoid problems outside the collection classes.
 
-One consideration when using `IEqualityComparer<T>` is that private methods etc.
-will not be available for the equality test.
+One consideration when using `IEqualityComparer<T>` is that private methods and similar will not be available for the equality test.
 
-If only one hashed collection is in play then it may be better to avoid `IEqualityComparer<T>` and encapsulate equality and hash code in the object itself.
-It is not ideal, in the first place, that a key dependency such as that between object and hashed collection cannot be enforced by the compiler but with the hashing and comparison logic elsewhere it would be even easier for a maintainer to make changes to a class's members without regard to the consequences for the collection.
+If only one hashed collection is in play, then it may be better to avoid `IEqualityComparer<T>` and encapsulate equality and hash code in the object itself.
+It is not ideal, in the first place, that a key dependency such as that between an object and a hashed collection cannot be enforced by the compiler, but with the hashing and comparison logic elsewhere, it would be even easier for a maintainer to make changes to a class's members without regard to the consequences for the collection.
 
-### Note on floating-point equality
+## Note on floating-point equality
 
 One primitive that can challenge the unwary coder is testing the [equality of floating-point values][0.30000000000000004.com].
-This is discussed in the _about.md_ document for the `floating-point-numbers` concept.
+This is discussed in the `about.md` document for the [`floating-point-numbers` concept][concept-floating-point-numbers].
 
-### Equality and Inheritance
+## Equality and Inheritance
 
 This [article][so-equals-inheritance] shows some of the decisions that have to be made with regard to equality and inheritance.
 They will only concern you if you are manipulating instances of a class and a derived class and need to test the equality between the two.
 
-[equality]: https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/expressions/equality
-[equatable]: https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/expressions/equality#types-can-define-different-equality-semantics
-[equality-comparer]: https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.iequalitycomparer-1
 [hash-set]: https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.hashset-1
-[hash-code]: https://learn.microsoft.com/en-us/dotnet/api/system.hashcode
 [get-hash-code]: https://learn.microsoft.com/en-us/dotnet/api/system.object.gethashcode
 [delegate-equality]: https://learn.microsoft.com/en-us/dotnet/api/system.delegate.equals
 [sequence-equal]: https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.sequenceequal
 [linq]: https://learn.microsoft.com/en-us/dotnet/csharp/linq/
 [0.30000000000000004.com]: https://0.30000000000000004.com/
+[concept-floating-point-numbers]: https://exercism.org/tracks/csharp/concepts/floating-point-numbers
 [so-equals-inheritance]: https://stackoverflow.com/questions/22154799/equals-method-inheritance-confusion
 [object-equals]: https://learn.microsoft.com/en-us/dotnet/api/system.object.equals
 [so-hashcode-equals]: https://stackoverflow.com/questions/371328/why-is-it-important-to-override-gethashcode-when-equals-method-is-overridden
 [operator-overloading]: https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/operator-overloading
+[operator-overloading-exercise]: https://exercism.org/tracks/csharp/exercises/hyperia-forex
 [dictionary]: https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2
 [wiki-hash]: https://en.wikipedia.org/wiki/Hash_function
 [hash-code-combine]: https://learn.microsoft.com/en-us/dotnet/api/system.hashcode.combine
 [wiki-immutable]: https://en.wikipedia.org/wiki/Immutable_object
 [struct]: https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/struct
+[structs-exercise]: https://exercism.org/tracks/csharp/exercises/land-grab-in-space
 [tuple-equality]: https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-tuples#tuple-equality
+[tuples-exercise]: https://exercism.org/tracks/csharp/exercises/phone-number-analysis

@@ -70,5 +70,13 @@
   {
     "url": "https://learn.microsoft.com/en-us/dotnet/api/system.object.gethashcode",
     "description": "get-hash-code"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/expressions/equality#types-can-define-different-equality-semantics",
+    "description": "equatable"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.iequalitycomparer-1",
+    "description": "equality-comparer"
   }
 ]
