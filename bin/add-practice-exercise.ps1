@@ -39,7 +39,7 @@ $projectFile = "${exerciseDir}/${ExerciseName}.csproj"
 & dotnet remove $projectFile package xunit.v3.mtp-v2
 & dotnet add $projectFile package Exercism.Tests.xunit.v3 --version 0.1.0-beta1
 & dotnet add $projectFile package xunit.runner.visualstudio --version 4.0.1
-& dotnet add $projectFile package xunit.v3.mtp-off --version 4.0.3
+& dotnet add $projectFile package xunit.v3 --version 4.0.3
 & dotnet add $projectFile package Microsoft.NET.Test.Sdk --version 18.11.1
 
 # Remove and update files
