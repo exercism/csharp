@@ -86,6 +86,7 @@
     <Project Path="practice/flower-field/FlowerField.csproj" />
     <Project Path="practice/food-chain/FoodChain.csproj" />
     <Project Path="practice/forth/Forth.csproj" />
+    <Project Path="practice/game-of-life/GameOfLife.csproj" />
     <Project Path="practice/gigasecond/Gigasecond.csproj" />
     <Project Path="practice/go-counting/GoCounting.csproj" />
     <Project Path="practice/grade-school/GradeSchool.csproj" />
