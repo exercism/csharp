@@ -55,8 +55,12 @@ jobs:
 
             cp -r "$1" "$dir"
             cd "$dir"
-            # Some exercises have fewer examples than solution files, so the other files stay as stubs
-            jq -r '[.files.solution, .files.exemplar // .files.example] | transpose[] | select(all) | @tsv' .meta/config.json |
+            # Pair the files by extension, because the lists can differ in order and length
+            jq -r '
+              def ext: split(".") | last;
+              .files | (.exemplar // .example) as $examples | .solution | group_by(ext)[] |
+                (.[0] | ext) as $ext | [., [$examples[] | select(ext == $ext)]] | transpose[] | select(all) | @tsv
+            ' .meta/config.json |
               while IFS=$'\t' read -r solution example; do cp "$example" "$solution"; done
             # The image may run as a different user
             chmod -R a+rwX .
