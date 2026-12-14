@@ -55,11 +55,19 @@ jobs:
 
             cp -r "$1" "$dir"
             cd "$dir"
-            # Pair the files by extension, because the lists can differ in order and length
+            # Match files by name, then by extension. Any examples left over are helper files,
+            # unless they are named as another example (such as Bowling.example3.elm).
             jq -r '
+              def name: split("/") | last;
               def ext: split(".") | last;
-              .files | (.exemplar // .example) as $examples | .solution | group_by(ext)[] |
-                (.[0] | ext) as $ext | [., [$examples[] | select(ext == $ext)]] | transpose[] | select(all) | @tsv
+              .files | .solution as $solutions | (.exemplar // .example) as $examples |
+                [$solutions[] as $solution | $examples[] | select(name == ($solution | name)) | [$solution, .]] as $same_name |
+                ($examples - [$same_name[][1]]) as $rest |
+                [$solutions - [$same_name[][0]] | group_by(ext)[] | (.[0] | ext) as $ext |
+                  [., [$rest[] | select(ext == $ext)]] | transpose[] | select(all)] as $same_ext |
+                [$rest - [$same_ext[][1]] | .[] | select(name | test("example|exemplar"; "i") | not) |
+                  [($solutions[0] | sub("[^/]*$"; "")) + name, .]] as $helpers |
+                ($same_name + $same_ext + $helpers)[] | @tsv
             ' .meta/config.json |
               while IFS=$'\t' read -r solution example; do cp "$example" "$solution"; done
             # The image may run as a different user
