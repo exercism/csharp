@@ -9,6 +9,9 @@ permissions:
 jobs:
   test-changed-exercises:
     runs-on: ubuntu-24.04
+    env:
+      IMAGE: exercism/${{ github.event.repository.name }}-test-runner
+      TIMEOUT_SECONDS: 20
     steps:
       - name: Checkout code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -41,8 +44,6 @@ jobs:
       - name: Pull test runner
         if: steps.changed.outputs.exercises != ''
         run: docker pull --quiet "$IMAGE"
-        env:
-          IMAGE: exercism/${{ github.event.repository.name }}-test-runner
 
       - name: Test changed exercises
         if: steps.changed.outputs.exercises != ''
@@ -73,10 +74,10 @@ jobs:
             # The image may run as a different user
             chmod -R a+rwX .
 
-            if ! timeout -k 1 60 docker run --rm --name "$slug" --stop-timeout 0 --network none --memory 3g \
+            if ! timeout -k 1 "$TIMEOUT_SECONDS" docker run --rm --name "$slug" --stop-timeout 0 --network none --memory 3g \
               -v "$dir:/mnt/exercism-iteration" \
               "$IMAGE" "$slug" /mnt/exercism-iteration/ /mnt/exercism-iteration/; then
-              echo "The test runner crashed or took longer than 60 seconds"
+              echo "The test runner crashed or took longer than $TIMEOUT_SECONDS seconds"
               docker kill "$slug" &> /dev/null || true
               exit 1
             fi
@@ -109,4 +110,3 @@ jobs:
           exit "$failed"
         env:
           EXERCISES: ${{ steps.changed.outputs.exercises }}
-          IMAGE: exercism/${{ github.event.repository.name }}-test-runner
