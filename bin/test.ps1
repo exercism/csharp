@@ -77,11 +77,44 @@ function Restore-Exercises($Exercises) {
 }
 
 function Run-Tests($Path) {
-    $target = if ($Path.EndsWith(".slnx")) { "--solution" } else { "--project" }
+    $buildLog = New-TemporaryFile
 
-    & dotnet restore --verbosity quiet --locked-mode $Path
-    & dotnet build   --verbosity quiet --no-restore $Path
-    & dotnet test    --no-build --no-progress $target $Path
+    try {
+        & dotnet restore --verbosity quiet --locked-mode $Path
+        & dotnet build   --verbosity quiet --no-restore $Path "-flp:v=minimal;logfile=$buildLog"
+        Run-Test-Apps (Parse-Test-Apps $buildLog)
+    } finally {
+        Remove-Item $buildLog
+    }
+}
+
+function Parse-Test-Apps($BuildLog) {
+    Select-String -Path $BuildLog -Pattern " -> (.+\.dll)$" |
+    ForEach-Object { $_.Matches[0].Groups[1].Value } |
+    Sort-Object -Unique
+}
+
+function Run-Test-Apps($TestApps) {
+    $results = $TestApps | ForEach-Object -ThrottleLimit ([Environment]::ProcessorCount) -Parallel {
+        $output = & dotnet exec $_ -noColor -noLogo 2>&1
+        [PSCustomObject]@{ TestApp = $_; Passed = $LASTEXITCODE -eq 0; Output = $output }
+    }
+
+    foreach ($result in $results | Sort-Object TestApp) {
+        if ($result.Passed) {
+            $result.Output | Select-String -Pattern "Total: \d+" | ForEach-Object { $_.Line.Trim() }
+        } else {
+            Write-Output "Failed: $($result.TestApp)"
+            $result.Output
+        }
+    }
+
+    $failed = @($results | Where-Object { -not $_.Passed })
+    Write-Output "Ran $($results.Count) test apps, $($failed.Count) failed"
+
+    if ($failed.Count -gt 0) {
+        throw "Tests failed in: $($failed.TestApp -join ', ')"
+    }
 }
 
 function Find-Exercise-Path($Exercise, $Exercises) {
