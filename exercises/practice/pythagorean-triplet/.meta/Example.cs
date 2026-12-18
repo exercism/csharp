@@ -1,18 +1,19 @@
 public static class PythagoreanTriplet
 {
-
     public static IEnumerable<(int a, int b, int c)> TripletsWithSum(int sum)
     {
-        var triplets = new List<(int a, int b, int c)>();
-        for (var c = sum / 2; c > 1; c--)
+        // Substituting c = sum - a - b into a² + b² = c² gives b = sum * (sum - 2a) / (2 * (sum - a))
+        for (var a = 1; a < sum / 3; a++)
         {
-            var left = sum - c;
-            for (int a = 1, b = left - a; b > a; a++, b--)
-            {
-                if (a * a + b * b == c * c)
-                    yield return (a, b, c);
-            }
+            var numerator = sum * (sum - 2 * a);
+            var denominator = 2 * (sum - a);
+
+            if (numerator % denominator != 0)
+                continue;
+
+            var b = numerator / denominator;
+            if (b > a)
+                yield return (a, b, sum - a - b);
         }
     }
-
 }

@@ -1,103 +1,66 @@
 public static class Alphametics
 {
-    public static IDictionary<char, int> Solve(string equation) => AlphameticsSolver.Solve(Parse(equation));
-
-    private static AlphameticsEquation Parse(string equation)
+    public static IDictionary<char, int> Solve(string equation)
     {
-        var (left, right) = ParseOperands(equation);
-        return new AlphameticsEquation(left, right);
-    }
+        var weights = new Dictionary<char, long>();
+        var leadingLetters = new HashSet<char>();
 
-    private static (string[] left, string[] right) ParseOperands(string equation)
-    {
-        var leftAndRightOperands = equation.Split(" == ");
-        var left = leftAndRightOperands[0].Split(" + ");
-        var right = leftAndRightOperands[1].Split(" + ");
+        var sides = equation.Split(" == ");
+        AddWeights(sides[0], 1);
+        AddWeights(sides[1], -1);
 
-        return (left, right);
-    }
-}
+        var letters = weights.Keys.OrderByDescending(letter => Math.Abs(weights[letter])).ToArray();
+        var letterWeights = letters.Select(letter => weights[letter]).ToArray();
+        var remainingMaximum = new long[letters.Length + 1];
+        for (var i = letters.Length - 1; i >= 0; i--)
+            remainingMaximum[i] = remainingMaximum[i + 1] + Math.Abs(letterWeights[i]) * 9;
 
-public class AlphameticsEquation
-{
-    public AlphameticsEquation(string[] left, string[] right)
-    {
-        foreach (var leftSideOperand in left)
-            ProcessOperand(leftSideOperand, 1);
+        var digits = new int[letters.Length];
+        var used = new bool[10];
 
-        foreach (var rightSideOperand in right)
-            ProcessOperand(rightSideOperand, -1);
-    }
+        if (!TryAssign(0, 0))
+            throw new ArgumentException("The puzzle has no solution");
 
-    public Dictionary<char, long> LettersWithCount { get; } = new Dictionary<char, long>();
-    public HashSet<char> NonZeroLetters { get; } = new HashSet<char>();
+        return letters.Zip(digits).ToDictionary(pair => pair.First, pair => pair.Second);
 
-    private void ProcessOperand(string operand, long multiplyCountBy)
-    {
-        var letterCount = multiplyCountBy;
-
-        for (var i = operand.Length - 1; i >= 0; i--)
+        void AddWeights(string side, long sign)
         {
-            var letter = operand[i];
-            if (LettersWithCount.TryGetValue(letter, out var existingCount))
-                LettersWithCount[letter] = existingCount + letterCount;
-            else
-                LettersWithCount[letter] = letterCount;
+            foreach (var operand in side.Split(" + "))
+            {
+                leadingLetters.Add(operand[0]);
 
-            letterCount *= 10;
+                var weight = sign;
+                for (var i = operand.Length - 1; i >= 0; i--)
+                {
+                    weights[operand[i]] = weights.GetValueOrDefault(operand[i]) + weight;
+                    weight *= 10;
+                }
+            }
         }
 
-        NonZeroLetters.Add(operand[0]);
-    }
-}
+        bool TryAssign(int index, long sum)
+        {
+            if (index == letters.Length)
+                return sum == 0;
 
-public static class AlphameticsSolver
-{
-    private static AlphameticsEquation? _equation;
-    
-    public static IDictionary<char, int> Solve(AlphameticsEquation equation)
-    {
-        _equation = equation;
-        
-        var letterCount = LetterCountCombinations(equation).FirstOrDefault(IsSolution) ?? throw new ArgumentException();
-        return SolutionForLetterCount(letterCount);
-    }
+            if (Math.Abs(sum) > remainingMaximum[index])
+                return false;
 
-    private static IEnumerable<int[]> LetterCountCombinations(AlphameticsEquation equation) 
-        => Enumerable.Range(0, 10)
-            .ToArray()
-            .Permutations(equation.LettersWithCount.Count);
+            for (var digit = leadingLetters.Contains(letters[index]) ? 1 : 0; digit <= 9; digit++)
+            {
+                if (used[digit])
+                    continue;
 
-    private static bool IsSolution(int[] letterCountCombination)
-    {
-        if (LetterCountHasInvalidNonZeroLetter())
+                used[digit] = true;
+                digits[index] = digit;
+
+                if (TryAssign(index + 1, sum + letterWeights[index] * digit))
+                    return true;
+
+                used[digit] = false;
+            }
+
             return false;
-
-        return _equation!.LettersWithCount.Values
-                .Zip(letterCountCombination, (count, solutionCount) => count * solutionCount).Sum() == 0;
-
-        bool LetterCountHasInvalidNonZeroLetter()
-        {
-            var zeroLetterIndex = Array.IndexOf(letterCountCombination, 0);
-            return zeroLetterIndex != -1 && _equation!.NonZeroLetters.Contains(_equation.LettersWithCount.Keys.ElementAt(zeroLetterIndex));
         }
-    }
-
-    private static Dictionary<char, int> SolutionForLetterCount(IEnumerable<int> letterCount) 
-        => letterCount
-            .Zip(_equation!.LettersWithCount.Keys, (x, y) => new KeyValuePair<char, int>(y, x))
-            .ToDictionary(x => x.Key, x => x.Value);
-}
-
-public static class EnumerableExtensions
-{
-    public static IEnumerable<T[]> Permutations<T>(this T[] source, int length)
-    {
-        if (length == 1)
-            return source.Select(t => new[] {t});
-
-        return source.Permutations(length - 1)
-            .SelectMany(t => source.Where(o => !t.Contains(o)),
-                (t1, t2) => t1.Concat(new T[] {t2}).ToArray());
     }
 }
