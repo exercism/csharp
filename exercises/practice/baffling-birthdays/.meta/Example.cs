@@ -17,12 +17,7 @@ public static class BafflingBirthdays
     }
 
     public static bool SharedBirthday(DateOnly[] birthdays) =>
-        birthdays
-            .SelectMany((birthday, i) => birthdays.Skip(i + 1), MatchingBirthday)
-            .Any(matching => matching);
-    
-    private static bool MatchingBirthday(DateOnly birthday1, DateOnly birthday2) =>
-        birthday1.Month == birthday2.Month && birthday1.Day == birthday2.Day;
+        birthdays.DistinctBy(birthday => (birthday.Month, birthday.Day)).Count() < birthdays.Length;
 
     public static double EstimatedProbabilityOfSharedBirthday(int numberOfBirthdays)
     {
