@@ -1,6 +1,6 @@
 [
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.text.regularexpressions.regex?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.text.regularexpressions.regex",
     "description": "regex"
   },
   {
@@ -8,11 +8,11 @@
     "description": "regex-comparison"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.text.regularexpressions.capturecollection?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.text.regularexpressions.capturecollection",
     "description": "capture"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.text.regularexpressions.regexoptions?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.text.regularexpressions.regexoptions",
     "description": "regex-options"
   },
   {

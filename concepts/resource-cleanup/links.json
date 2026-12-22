@@ -1,10 +1,10 @@
 [
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.idisposable?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.idisposable",
     "description": "idisposable"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.idisposable.dispose?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.idisposable.dispose",
     "description": "dispose"
   },
   {
@@ -16,11 +16,11 @@
     "description": "using-statement"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.io.stream?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.io.stream",
     "description": "stream"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.io.textreader?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.io.textreader",
     "description": "text-reader"
   },
   {

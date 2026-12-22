@@ -28,15 +28,15 @@
     "description": "udt-deconstruction"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.tuple?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.tuple",
     "description": "system-tuple"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.valuetuple-8?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.valuetuple-8",
     "description": "system-value-tuple"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.valuetuple-8?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.valuetuple-8",
     "description": "system-value-tuple"
   },
   {

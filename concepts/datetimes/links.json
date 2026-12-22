@@ -12,7 +12,7 @@
     "description": "parse"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.datetime.tostring?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.datetime.tostring",
     "description": "to-string"
   }
 ]

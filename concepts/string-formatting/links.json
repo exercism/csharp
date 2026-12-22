@@ -1,6 +1,6 @@
 [
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.icustomformatter?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.icustomformatter",
     "description": "custom-formatter"
   },
   {
@@ -16,7 +16,7 @@
     "description": "string-builder"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.iformatprovider?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.iformatprovider",
     "description": "format-provider"
   },
   {
@@ -32,7 +32,7 @@
     "description": "composite-formatting"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.icustomformatter?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.icustomformatter",
     "description": "custom-formatter"
   },
   {
@@ -56,7 +56,7 @@
     "description": "enum-format-strings"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.guid.tostring?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.guid.tostring",
     "description": "guid-format-strings"
   },
   {

@@ -20,7 +20,7 @@
     "description": "cast-operator"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.int32.parse?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.int32.parse",
     "description": "int32-parse"
   },
   {
@@ -40,11 +40,11 @@
     "description": "custom-casts"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.numerics.biginteger.op_explicit?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.numerics.biginteger.op_explicit",
     "description": "big-integer-explicit"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.numerics.biginteger.op_implicit?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.numerics.biginteger.op_implicit",
     "description": "big-integer-implicit"
   },
   {

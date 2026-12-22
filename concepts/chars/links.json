@@ -8,27 +8,27 @@
     "description": "chars-tutorial"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.char.issurrogate?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.char.issurrogate",
     "description": "surrogates"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.char.iscontrol?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.char.iscontrol",
     "description": "is-control"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.char.isdigit?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.char.isdigit",
     "description": "is-digit"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.globalization.stringinfo?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.globalization.stringinfo",
     "description": "string-info"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.globalization.stringinfo.getnexttextelement?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.globalization.stringinfo.getnexttextelement",
     "description": "get-next-text-element"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.text.rune?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.text.rune",
     "description": "runes"
   },
   {
@@ -44,23 +44,23 @@
     "description": "to-lower"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.char.toupperinvariant?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.char.toupperinvariant",
     "description": "to-upper-invariant"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.char.tolowerinvariant?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.char.tolowerinvariant",
     "description": "to-lower-invariant"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.globalization.cultureinfo?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.globalization.cultureinfo",
     "description": "culture-info"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.char.compareto?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.char.compareto",
     "description": "compare-to"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.uint16?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.uint16",
     "description": "uint16"
   }
 ]
