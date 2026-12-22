@@ -8,7 +8,7 @@
     "description": "string-interpolation"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.string.format?view=netcore-3.1#System_String_Format_System_String_System_Object_System_Object_System_Object_",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.string.format#system-string-format(system-string-system-object-system-object-system-object)",
     "description": "string-format"
   },
   {

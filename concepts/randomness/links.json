@@ -4,11 +4,11 @@
     "description": "system-random"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random?view=netcore-3.1#instantiating-the-random-number-generator",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random#instantiate-the-random-number-generator",
     "description": "random-seedless"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random?view=netcore-3.1#UniqueArray",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random#retrieve-a-unique-element-from-an-array-or-collection",
     "description": "random-use-case-array"
   },
   {
@@ -16,11 +16,11 @@
     "description": "random-use-cases"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random?view=netcore-3.1#the-systemrandom-class-and-thread-safety",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random#thread-safety",
     "description": "random-thread-safety"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random?view=netcore-3.1#avoiding-multiple-instantiations",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random#thread-safety",
     "description": "random-multiple-instantiations"
   },
   {

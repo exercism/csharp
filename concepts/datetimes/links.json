@@ -8,7 +8,7 @@
     "description": "methods"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.datetime.parse?view=netcore-3.1#System_DateTime_Parse_System_String_",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.datetime.parse#system-datetime-parse(system-string)",
     "description": "parse"
   },
   {

@@ -36,11 +36,11 @@
     "description": "char-encoding-net"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.char.toupper?view=netcore-3.1#System_Char_ToUpper_System_Char_System_Globalization_CultureInfo_",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.char.toupper#system-char-toupper(system-char-system-globalization-cultureinfo)",
     "description": "to-upper"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.char.tolower?view=netcore-3.1#System_Char_ToLower_System_Char_System_Globalization_CultureInfo_",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.char.tolower#system-char-tolower(system-char-system-globalization-cultureinfo)",
     "description": "to-lower"
   },
   {
