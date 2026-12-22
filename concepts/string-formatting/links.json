@@ -1,6 +1,6 @@
 [
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.icustomformatter?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.icustomformatter",
     "description": "custom-formatter"
   },
   {
@@ -8,7 +8,7 @@
     "description": "string-interpolation"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.string.format?view=netcore-3.1#System_String_Format_System_String_System_Object_System_Object_System_Object_",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.string.format#system-string-format(system-string-system-object-system-object-system-object)",
     "description": "string-format"
   },
   {
@@ -16,7 +16,7 @@
     "description": "string-builder"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.iformatprovider?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.iformatprovider",
     "description": "format-provider"
   },
   {
@@ -32,7 +32,7 @@
     "description": "composite-formatting"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.icustomformatter?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.icustomformatter",
     "description": "custom-formatter"
   },
   {
@@ -56,7 +56,7 @@
     "description": "enum-format-strings"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.guid.tostring?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.guid.tostring",
     "description": "guid-format-strings"
   },
   {

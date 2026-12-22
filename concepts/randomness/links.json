@@ -1,34 +1,34 @@
 [
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random",
     "description": "system-random"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random?view=netcore-3.1#instantiating-the-random-number-generator",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random#instantiate-the-random-number-generator",
     "description": "random-seedless"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random?view=netcore-3.1#UniqueArray",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random#retrieve-a-unique-element-from-an-array-or-collection",
     "description": "random-use-case-array"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random?view=netcore-3.1#generate-random-boolean-values",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random#generate-random-boolean-values",
     "description": "random-use-cases"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random?view=netcore-3.1#the-systemrandom-class-and-thread-safety",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random#thread-safety",
     "description": "random-thread-safety"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random?view=netcore-3.1#avoiding-multiple-instantiations",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.random#thread-safety",
     "description": "random-multiple-instantiations"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.security.cryptography.rngcryptoserviceprovider?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.security.cryptography.rngcryptoserviceprovider",
     "description": "crypto-provider"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.security.cryptography.randomnumbergenerator?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.security.cryptography.randomnumbergenerator",
     "description": "crypto-rng"
   },
   {

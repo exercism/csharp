@@ -1,6 +1,6 @@
 [
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1",
     "description": "lists-docs"
   },
   {
@@ -12,7 +12,7 @@
     "description": "linq"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=netcore-3.1",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1",
     "description": "lists-docs"
   },
   {
