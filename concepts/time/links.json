@@ -4,7 +4,7 @@
     "description": "date-time"
   },
   {
-    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.timespan?view=netcore-2.0",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.timespan",
     "description": "time-span"
   },
   {
