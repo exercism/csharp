@@ -98,5 +98,5 @@ public static string ToRna(string dna)
 [dictionary]: https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2
 [target-typed-new]: https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/proposals/csharp-9.0/target-typed-new
 [enumerable.select]: https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.select
-[enumerable.to-array]: https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.toarray?view=net-7.0
+[enumerable.to-array]: https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.toarray
 [expression-bodied-member]: https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/statements-expressions-operators/expression-bodied-members
