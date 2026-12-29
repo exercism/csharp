@@ -1,0 +1,112 @@
+name: Test Runner
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test-changed-exercises:
+    runs-on: ubuntu-24.04
+    env:
+      IMAGE: exercism/${{ github.event.repository.name }}-test-runner
+      TIMEOUT_SECONDS: 20
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 2
+
+      - name: Find changed exercises
+        id: changed
+        shell: bash
+        run: |
+          exercises=$(
+            git -c core.quotePath=false diff --name-only --no-renames HEAD^1 HEAD -- \
+              exercises/concept exercises/practice \
+              ':(exclude,glob)exercises/*/*/.docs/**' \
+              ':(exclude,glob)exercises/*/*/.approaches/**' \
+              ':(exclude,glob)exercises/*/*/.articles/**' |
+              cut -d/ -f1-3 | sort -u |
+              while read -r path; do
+                # A deleted exercise is still in the diff
+                if [[ -d "$path" ]]; then echo "$path"; fi
+              done
+          )
+          echo "${exercises:-No exercises changed}"
+          {
+            echo "exercises<<EOF"
+            echo "$exercises"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Pull test runner
+        if: steps.changed.outputs.exercises != ''
+        run: docker pull --quiet "$IMAGE"
+
+      - name: Test changed exercises
+        if: steps.changed.outputs.exercises != ''
+        shell: bash
+        run: |
+          test_exercise() {
+            slug=$(basename "$1")
+            dir="$RUNNER_TEMP/$slug"
+            exec &> "$dir.log"
+
+            cp -r "$1" "$dir"
+            cd "$dir"
+            # Match files by name, then by extension. Any examples left over are helper files,
+            # unless they are named as another example (such as Bowling.example3.elm).
+            jq -r '
+              def name: split("/") | last;
+              def ext: split(".") | last;
+              .files | .solution as $solutions | (.exemplar // .example) as $examples |
+                [$solutions[] as $solution | $examples[] | select(name == ($solution | name)) | [$solution, .]] as $same_name |
+                ($examples - [$same_name[][1]]) as $rest |
+                [$solutions - [$same_name[][0]] | group_by(ext)[] | (.[0] | ext) as $ext |
+                  [., [$rest[] | select(ext == $ext)]] | transpose[] | select(all)] as $same_ext |
+                [$rest - [$same_ext[][1]] | .[] | select(name | test("example|exemplar"; "i") | not) |
+                  [($solutions[0] | sub("[^/]*$"; "")) + name, .]] as $helpers |
+                ($same_name + $same_ext + $helpers)[] | @tsv
+            ' .meta/config.json |
+              while IFS=$'\t' read -r solution example; do cp "$example" "$solution"; done
+            # The image may run as a different user
+            chmod -R a+rwX .
+
+            if ! timeout -k 1 "$TIMEOUT_SECONDS" docker run --rm --name "$slug" --stop-timeout 0 --network none --memory 3g \
+              -v "$dir:/mnt/exercism-iteration" \
+              "$IMAGE" "$slug" /mnt/exercism-iteration/ /mnt/exercism-iteration/; then
+              echo "The test runner crashed or took longer than $TIMEOUT_SECONDS seconds"
+              docker kill "$slug" &> /dev/null || true
+              exit 1
+            fi
+            jq -e '.status == "pass"' results.json > /dev/null
+            touch "$dir.passed"
+          }
+
+          for exercise in $EXERCISES; do
+            while (($(jobs -rp | wc -l) >= $(nproc))); do wait -n || true; done
+            test_exercise "$exercise" &
+          done
+          wait
+
+          failed=0
+          for exercise in $EXERCISES; do
+            slug=$(basename "$exercise")
+            dir="$RUNNER_TEMP/$slug"
+            if [[ -f "$dir.passed" ]]; then
+              echo "PASS: $slug"
+              continue
+            fi
+
+            failed=1
+            echo "::error::$slug did not pass on the test runner"
+            cat "$dir.log"
+            if [[ -f "$dir/results.json" ]]; then
+              jq -r '"Status: \(.status)", (.message // empty), (.tests[]? | select(.status != "pass") | "\(.status | ascii_upcase): \(.name)\n\(.message // "")")' "$dir/results.json" || true
+            fi
+          done
+          exit "$failed"
+        env:
+          EXERCISES: ${{ steps.changed.outputs.exercises }}
