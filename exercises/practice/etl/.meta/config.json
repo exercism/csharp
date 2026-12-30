@@ -22,7 +22,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Etl.csproj"
+      "Etl.csproj",
+      "global.json"
     ]
   },
   "blurb": "Change the data format for scoring a game to more easily add other languages.",

@@ -13,7 +13,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "LineUp.csproj"
+      "LineUp.csproj",
+      "global.json"
     ]
   },
   "blurb": "Help lining up customers at Yaʻqūb's Deli.",

@@ -16,7 +16,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "JedliksToys.csproj"
+      "JedliksToys.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about classes by working on a remote controlled car."

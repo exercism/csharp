@@ -13,7 +13,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "IntergalacticTransmission.csproj"
+      "IntergalacticTransmission.csproj",
+      "global.json"
     ]
   },
   "blurb": "Add parity bits to a message for transmission.",

@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "VariableLengthQuantity.csproj"
+      "VariableLengthQuantity.csproj",
+      "global.json"
     ]
   },
   "blurb": "Implement variable length quantity encoding and decoding.",

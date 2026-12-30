@@ -18,7 +18,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "RemoteControlCompetition.csproj"
+      "RemoteControlCompetition.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about interfaces by working on cars."

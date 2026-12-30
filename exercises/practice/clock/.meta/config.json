@@ -28,7 +28,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Clock.csproj"
+      "Clock.csproj",
+      "global.json"
     ]
   },
   "blurb": "Implement a clock that handles times without dates.",

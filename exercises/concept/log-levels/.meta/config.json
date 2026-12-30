@@ -16,7 +16,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "LogLevels.csproj"
+      "LogLevels.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about strings by processing logs."

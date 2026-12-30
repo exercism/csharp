@@ -18,7 +18,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "HyperiaForex.csproj"
+      "HyperiaForex.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about operator overloading by introducing a new currency to a bank."

@@ -17,7 +17,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "AuthenticationSystem.csproj"
+      "AuthenticationSystem.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about the const and readonly keywords by refactoring an authentication system."

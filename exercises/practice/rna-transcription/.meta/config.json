@@ -21,7 +21,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "RnaTranscription.csproj"
+      "RnaTranscription.csproj",
+      "global.json"
     ]
   },
   "blurb": "Given a DNA strand, return its RNA complement.",

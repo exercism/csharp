@@ -20,7 +20,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "PigLatin.csproj"
+      "PigLatin.csproj",
+      "global.json"
     ]
   },
   "blurb": "Implement a program that translates from English to Pig Latin.",

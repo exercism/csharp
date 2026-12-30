@@ -22,7 +22,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Triangle.csproj"
+      "Triangle.csproj",
+      "global.json"
     ]
   },
   "blurb": "Determine if a triangle is equilateral, isosceles, or scalene.",

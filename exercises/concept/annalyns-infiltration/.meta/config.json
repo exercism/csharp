@@ -16,7 +16,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "AnnalynsInfiltration.csproj"
+      "AnnalynsInfiltration.csproj",
+      "global.json"
     ]
   },
   "forked_from": [

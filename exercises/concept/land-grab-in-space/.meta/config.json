@@ -19,7 +19,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "LandGrabInSpace.csproj"
+      "LandGrabInSpace.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about structs by improving the performance of a land claim system."

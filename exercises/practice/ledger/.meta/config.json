@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Ledger.csproj"
+      "Ledger.csproj",
+      "global.json"
     ]
   },
   "blurb": "Refactor a ledger printer."

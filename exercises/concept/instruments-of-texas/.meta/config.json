@@ -17,7 +17,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "InstrumentsOfTexas.csproj"
+      "InstrumentsOfTexas.csproj",
+      "global.json"
     ]
   },
   "forked_from": [

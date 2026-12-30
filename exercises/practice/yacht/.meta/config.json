@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Yacht.csproj"
+      "Yacht.csproj",
+      "global.json"
     ]
   },
   "blurb": "Score a single throw of dice in the game Yacht.",

@@ -20,7 +20,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "ErrorHandling.csproj"
+      "ErrorHandling.csproj",
+      "global.json"
     ]
   },
   "blurb": "Implement various kinds of error handling and resource management."

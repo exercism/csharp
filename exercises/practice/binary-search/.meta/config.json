@@ -20,7 +20,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "BinarySearch.csproj"
+      "BinarySearch.csproj",
+      "global.json"
     ]
   },
   "blurb": "Implement a binary search algorithm.",

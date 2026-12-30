@@ -23,7 +23,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Acronym.csproj"
+      "Acronym.csproj",
+      "global.json"
     ]
   },
   "blurb": "Convert a long phrase to its acronym.",

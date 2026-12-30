@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "HighScores.csproj"
+      "HighScores.csproj",
+      "global.json"
     ]
   },
   "blurb": "Manage a player's High Score list.",

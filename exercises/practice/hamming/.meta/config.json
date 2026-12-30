@@ -21,7 +21,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Hamming.csproj"
+      "Hamming.csproj",
+      "global.json"
     ]
   },
   "blurb": "Calculate the Hamming distance between two DNA strands.",

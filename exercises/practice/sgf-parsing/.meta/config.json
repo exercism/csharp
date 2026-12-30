@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "SgfParsing.csproj"
+      "SgfParsing.csproj",
+      "global.json"
     ]
   },
   "blurb": "Parsing a Smart Game Format string."

@@ -18,7 +18,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "ArmstrongNumbers.csproj"
+      "ArmstrongNumbers.csproj",
+      "global.json"
     ]
   },
   "blurb": "Determine if a number is an Armstrong number.",

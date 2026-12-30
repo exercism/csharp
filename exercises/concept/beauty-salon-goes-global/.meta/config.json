@@ -17,7 +17,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "BeautySalonGoesGlobal.csproj"
+      "BeautySalonGoesGlobal.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about the DateTime class by helping a salon deal with timezones."

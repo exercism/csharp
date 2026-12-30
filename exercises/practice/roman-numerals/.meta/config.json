@@ -20,7 +20,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "RomanNumerals.csproj"
+      "RomanNumerals.csproj",
+      "global.json"
     ]
   },
   "blurb": "Convert modern Arabic numbers into Roman numerals.",

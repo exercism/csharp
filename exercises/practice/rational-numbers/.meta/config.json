@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "RationalNumbers.csproj"
+      "RationalNumbers.csproj",
+      "global.json"
     ]
   },
   "blurb": "Implement rational numbers.",

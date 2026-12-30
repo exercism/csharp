@@ -18,7 +18,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "TracksOnTracksOnTracks.csproj"
+      "TracksOnTracksOnTracks.csproj",
+      "global.json"
     ]
   },
   "forked_from": [

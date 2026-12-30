@@ -16,7 +16,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "LuciansLusciousLasagna.csproj"
+      "LuciansLusciousLasagna.csproj",
+      "global.json"
     ]
   },
   "forked_from": [

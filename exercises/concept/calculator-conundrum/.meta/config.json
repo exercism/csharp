@@ -21,7 +21,8 @@
       "SimpleOperation.cs"
     ],
     "invalidator": [
-      "CalculatorConundrum.csproj"
+      "CalculatorConundrum.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about error handling by working on a simple calculator."

@@ -13,7 +13,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "SwiftScheduling.csproj"
+      "SwiftScheduling.csproj",
+      "global.json"
     ]
   },
   "blurb": "Convert delivery date descriptions to actual delivery dates.",

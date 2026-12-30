@@ -20,7 +20,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "BinarySearchTree.csproj"
+      "BinarySearchTree.csproj",
+      "global.json"
     ]
   },
   "blurb": "Insert and search for numbers in a binary tree.",

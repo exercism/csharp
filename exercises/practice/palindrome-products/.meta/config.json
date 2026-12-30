@@ -20,7 +20,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "PalindromeProducts.csproj"
+      "PalindromeProducts.csproj",
+      "global.json"
     ]
   },
   "test_runner": false,

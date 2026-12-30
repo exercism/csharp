@@ -18,7 +18,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Rectangles.csproj"
+      "Rectangles.csproj",
+      "global.json"
     ]
   },
   "blurb": "Count the rectangles in an ASCII diagram."

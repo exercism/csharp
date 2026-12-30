@@ -17,7 +17,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "PhoneNumberAnalysis.csproj"
+      "PhoneNumberAnalysis.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about tuples by analysing phone numbers."

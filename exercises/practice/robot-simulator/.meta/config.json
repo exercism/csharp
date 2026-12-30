@@ -21,7 +21,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "RobotSimulator.csproj"
+      "RobotSimulator.csproj",
+      "global.json"
     ]
   },
   "blurb": "Write a robot simulator.",

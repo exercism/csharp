@@ -21,7 +21,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Meetup.csproj"
+      "Meetup.csproj",
+      "global.json"
     ]
   },
   "blurb": "Calculate the date of meetups.",

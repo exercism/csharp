@@ -22,7 +22,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Luhn.csproj"
+      "Luhn.csproj",
+      "global.json"
     ]
   },
   "blurb": "Given a number determine whether or not it is valid per the Luhn formula.",

@@ -20,7 +20,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "SimpleLinkedList.csproj"
+      "SimpleLinkedList.csproj",
+      "global.json"
     ]
   },
   "blurb": "Write a simple linked list implementation that uses Elements and a List.",

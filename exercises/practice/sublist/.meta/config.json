@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Sublist.csproj"
+      "Sublist.csproj",
+      "global.json"
     ]
   },
   "blurb": "Determine if a list is a sublist of another list."

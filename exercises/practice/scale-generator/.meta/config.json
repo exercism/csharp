@@ -18,7 +18,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "ScaleGenerator.csproj"
+      "ScaleGenerator.csproj",
+      "global.json"
     ]
   },
   "blurb": "Generate musical scales, given a starting note and a set of intervals."

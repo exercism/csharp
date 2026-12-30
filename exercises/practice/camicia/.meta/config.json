@@ -13,7 +13,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Camicia.csproj"
+      "Camicia.csproj",
+      "global.json"
     ]
   },
   "blurb": "Simulate the card game and determine whether the match ends or enters an infinite loop.",

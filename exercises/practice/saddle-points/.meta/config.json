@@ -23,7 +23,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "SaddlePoints.csproj"
+      "SaddlePoints.csproj",
+      "global.json"
     ]
   },
   "blurb": "Detect saddle points in a matrix.",

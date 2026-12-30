@@ -18,7 +18,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "InternationalCallingConnoisseur.csproj"
+      "InternationalCallingConnoisseur.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about dictionaries by keeping track of international dialling codes."

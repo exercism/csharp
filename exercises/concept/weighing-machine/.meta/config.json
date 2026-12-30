@@ -19,7 +19,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "WeighingMachine.csproj"
+      "WeighingMachine.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about properties by modelling a weighing machine."

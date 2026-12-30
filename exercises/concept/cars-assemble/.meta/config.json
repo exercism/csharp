@@ -16,7 +16,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "CarsAssemble.csproj"
+      "CarsAssemble.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about numbers by analyzing the production of an assembly line."

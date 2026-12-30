@@ -18,7 +18,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "ProteinTranslation.csproj"
+      "ProteinTranslation.csproj",
+      "global.json"
     ]
   },
   "blurb": "Translate RNA sequences into proteins.",

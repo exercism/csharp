@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Forth.csproj"
+      "Forth.csproj",
+      "global.json"
     ]
   },
   "blurb": "Implement an evaluator for a very simple subset of Forth."

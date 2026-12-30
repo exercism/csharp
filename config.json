@@ -32,7 +32,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "%{pascal_slug}.csproj"
+      "%{pascal_slug}.csproj",
+      "global.json"
     ]
   },
   "exercises": {

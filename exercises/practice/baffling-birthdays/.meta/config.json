@@ -13,7 +13,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "BafflingBirthdays.csproj"
+      "BafflingBirthdays.csproj",
+      "global.json"
     ]
   },
   "blurb": "Estimate the birthday paradox's probabilities.",

@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Poker.csproj"
+      "Poker.csproj",
+      "global.json"
     ]
   },
   "blurb": "Pick the best hand(s) from a list of poker hands.",

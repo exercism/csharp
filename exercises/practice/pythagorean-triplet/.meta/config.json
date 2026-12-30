@@ -22,7 +22,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "PythagoreanTriplet.csproj"
+      "PythagoreanTriplet.csproj",
+      "global.json"
     ]
   },
   "blurb": "Given an integer N, find all Pythagorean triplets for which a + b + c = N.",

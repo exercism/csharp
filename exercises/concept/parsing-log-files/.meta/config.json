@@ -17,7 +17,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "ParsingLogFiles.csproj"
+      "ParsingLogFiles.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about regular expressions by parsing logs."

@@ -22,7 +22,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "RestApi.csproj"
+      "RestApi.csproj",
+      "global.json"
     ]
   },
   "blurb": "Implement a RESTful API for tracking IOUs."

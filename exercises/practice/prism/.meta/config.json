@@ -13,7 +13,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Prism.csproj"
+      "Prism.csproj",
+      "global.json"
     ]
   },
   "blurb": "Calculate the path of a laser through refractive prisms.",

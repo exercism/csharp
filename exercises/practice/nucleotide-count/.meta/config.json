@@ -24,7 +24,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "NucleotideCount.csproj"
+      "NucleotideCount.csproj",
+      "global.json"
     ]
   },
   "blurb": "Given a DNA string, compute how many times each nucleotide occurs in the string.",

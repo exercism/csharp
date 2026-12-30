@@ -18,7 +18,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "RedVsBlueDarwinStyle.csproj"
+      "RedVsBlueDarwinStyle.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about namespaces by managing car development teams."

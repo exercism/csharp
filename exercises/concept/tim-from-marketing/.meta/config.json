@@ -16,7 +16,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "TimFromMarketing.csproj"
+      "TimFromMarketing.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about nullables by printing name badges."

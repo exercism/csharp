@@ -22,7 +22,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "WordCount.csproj"
+      "WordCount.csproj",
+      "global.json"
     ]
   },
   "blurb": "Given a phrase, count the occurrences of each word in that phrase.",

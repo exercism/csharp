@@ -20,7 +20,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "FlowerField.csproj"
+      "FlowerField.csproj",
+      "global.json"
     ]
   },
   "blurb": "Mark all the flowers in a garden."

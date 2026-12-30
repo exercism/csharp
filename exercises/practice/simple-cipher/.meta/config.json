@@ -22,7 +22,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "SimpleCipher.csproj"
+      "SimpleCipher.csproj",
+      "global.json"
     ]
   },
   "blurb": "Implement the Vigenère cipher, a simple substitution cipher.",

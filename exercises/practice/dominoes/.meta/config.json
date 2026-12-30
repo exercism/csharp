@@ -20,7 +20,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Dominoes.csproj"
+      "Dominoes.csproj",
+      "global.json"
     ]
   },
   "blurb": "Make a chain of dominoes."

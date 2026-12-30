@@ -21,7 +21,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "PascalsTriangle.csproj"
+      "PascalsTriangle.csproj",
+      "global.json"
     ]
   },
   "blurb": "Compute Pascal's triangle up to a given number of rows.",

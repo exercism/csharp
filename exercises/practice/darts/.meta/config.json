@@ -20,7 +20,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Darts.csproj"
+      "Darts.csproj",
+      "global.json"
     ]
   },
   "blurb": "Calculate the points scored in a single toss of a Darts game.",

@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Bowling.csproj"
+      "Bowling.csproj",
+      "global.json"
     ]
   },
   "blurb": "Score a bowling game.",

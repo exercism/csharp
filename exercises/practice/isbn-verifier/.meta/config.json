@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "IsbnVerifier.csproj"
+      "IsbnVerifier.csproj",
+      "global.json"
     ]
   },
   "blurb": "Check if a given string is a valid ISBN-10 number.",
