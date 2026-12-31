@@ -17,7 +17,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "SecureMunchesterUnited.csproj"
+      "SecureMunchesterUnited.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about casting by creating security passes."

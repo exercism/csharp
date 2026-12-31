@@ -17,7 +17,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "HelloWorld.csproj"
+      "HelloWorld.csproj",
+      "global.json"
     ]
   },
   "blurb": "Exercism's classic introductory exercise. Just say \"Hello, World!\".",

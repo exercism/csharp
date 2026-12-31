@@ -20,7 +20,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Raindrops.csproj"
+      "Raindrops.csproj",
+      "global.json"
     ]
   },
   "blurb": "Convert a number into its corresponding raindrop sounds - Pling, Plang and Plong.",

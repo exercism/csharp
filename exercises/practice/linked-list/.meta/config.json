@@ -20,7 +20,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "LinkedList.csproj"
+      "LinkedList.csproj",
+      "global.json"
     ]
   },
   "blurb": "Implement a doubly linked list.",

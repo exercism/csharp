@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "GoCounting.csproj"
+      "GoCounting.csproj",
+      "global.json"
     ]
   },
   "blurb": "Count the scored points on a Go board."

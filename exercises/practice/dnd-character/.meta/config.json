@@ -18,7 +18,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "DndCharacter.csproj"
+      "DndCharacter.csproj",
+      "global.json"
     ]
   },
   "blurb": "Randomly generate Dungeons & Dragons characters.",

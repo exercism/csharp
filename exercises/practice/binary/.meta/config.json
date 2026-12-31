@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Binary.csproj"
+      "Binary.csproj",
+      "global.json"
     ]
   },
   "blurb": "Convert a binary number, represented as a string (e.g. '101010'), to its decimal equivalent using first principles.",

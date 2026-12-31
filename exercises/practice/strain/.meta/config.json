@@ -20,7 +20,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Strain.csproj"
+      "Strain.csproj",
+      "global.json"
     ]
   },
   "blurb": "Implement the `keep` and `discard` operation on collections.",

@@ -13,7 +13,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "KillerSudokuHelper.csproj"
+      "KillerSudokuHelper.csproj",
+      "global.json"
     ]
   },
   "blurb": "Write a tool that makes it easier to solve Killer Sudokus.",

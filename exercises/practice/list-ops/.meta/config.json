@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "ListOps.csproj"
+      "ListOps.csproj",
+      "global.json"
     ]
   },
   "blurb": "Implement basic list operations."

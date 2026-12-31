@@ -20,7 +20,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "RollTheDie.csproj"
+      "RollTheDie.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about randomness by generating numbers in a game."

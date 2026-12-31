@@ -17,7 +17,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "TheWeatherInDeather.csproj"
+      "TheWeatherInDeather.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about expressions by improving legacy code."

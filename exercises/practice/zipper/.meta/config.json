@@ -18,7 +18,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Zipper.csproj"
+      "Zipper.csproj",
+      "global.json"
     ]
   },
   "blurb": "Creating a zipper for a binary tree."

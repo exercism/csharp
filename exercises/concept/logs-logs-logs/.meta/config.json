@@ -17,7 +17,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "LogsLogsLogs.csproj"
+      "LogsLogsLogs.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about enums by parsing logs."

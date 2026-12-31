@@ -18,7 +18,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "DotDsl.csproj"
+      "DotDsl.csproj",
+      "global.json"
     ]
   },
   "blurb": "Write a Domain Specific Language similar to the Graphviz dot language.",

@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "CustomSet.csproj"
+      "CustomSet.csproj",
+      "global.json"
     ]
   },
   "blurb": "Create a custom set type."

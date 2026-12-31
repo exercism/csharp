@@ -20,7 +20,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "ParallelLetterFrequency.csproj"
+      "ParallelLetterFrequency.csproj",
+      "global.json"
     ]
   },
   "blurb": "Count the frequency of letters in texts using parallel computation."

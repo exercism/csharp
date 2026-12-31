@@ -18,7 +18,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "ZebraPuzzle.csproj"
+      "ZebraPuzzle.csproj",
+      "global.json"
     ]
   },
   "blurb": "Solve the zebra puzzle.",

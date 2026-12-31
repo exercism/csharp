@@ -16,7 +16,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "WizardsAndWarriors.csproj"
+      "WizardsAndWarriors.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about inheritance by creating an RPG."

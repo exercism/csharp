@@ -20,7 +20,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Isogram.csproj"
+      "Isogram.csproj",
+      "global.json"
     ]
   },
   "blurb": "Determine whether a phrase is an isogram, a word with no repeated letters.",

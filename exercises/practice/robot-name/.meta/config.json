@@ -23,7 +23,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "RobotName.csproj"
+      "RobotName.csproj",
+      "global.json"
     ]
   },
   "blurb": "Manage robot factory settings.",

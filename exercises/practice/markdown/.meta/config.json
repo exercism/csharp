@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Markdown.csproj"
+      "Markdown.csproj",
+      "global.json"
     ]
   },
   "blurb": "Refactor a Markdown parser."

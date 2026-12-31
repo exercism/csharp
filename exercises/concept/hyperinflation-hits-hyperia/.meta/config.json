@@ -20,7 +20,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "HyperinflationHitsHyperia.csproj"
+      "HyperinflationHitsHyperia.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about arithmetic overflow by dealing with hyperinflation."

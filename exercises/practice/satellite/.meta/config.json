@@ -13,7 +13,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Satellite.csproj"
+      "Satellite.csproj",
+      "global.json"
     ]
   },
   "blurb": "Rebuild binary trees from pre-order and in-order traversals."

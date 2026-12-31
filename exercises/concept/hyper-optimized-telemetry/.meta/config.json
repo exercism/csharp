@@ -17,7 +17,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "HyperOptimizedTelemetry.csproj"
+      "HyperOptimizedTelemetry.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about bit conversion by implementing a message protocol."

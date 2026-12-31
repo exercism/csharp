@@ -23,7 +23,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Wordy.csproj"
+      "Wordy.csproj",
+      "global.json"
     ]
   },
   "blurb": "Parse and evaluate simple math word problems returning the answer as an integer.",

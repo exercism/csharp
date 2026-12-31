@@ -16,7 +16,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "NeedForSpeed.csproj"
+      "NeedForSpeed.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about classes by creating cars."

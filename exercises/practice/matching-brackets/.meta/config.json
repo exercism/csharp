@@ -21,7 +21,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "MatchingBrackets.csproj"
+      "MatchingBrackets.csproj",
+      "global.json"
     ]
   },
   "blurb": "Make sure the brackets and braces all match.",

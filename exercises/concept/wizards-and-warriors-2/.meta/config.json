@@ -16,7 +16,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "WizardsAndWarriors2.csproj"
+      "WizardsAndWarriors2.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about classes by extending an RPG."

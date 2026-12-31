@@ -21,7 +21,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Allergies.csproj"
+      "Allergies.csproj",
+      "global.json"
     ]
   },
   "blurb": "Given a person's allergy score, determine whether or not they're allergic to a given item, and their full list of allergies.",

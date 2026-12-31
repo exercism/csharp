@@ -22,7 +22,8 @@
       "OffFieldActivitiesAndCharacters.cs"
     ],
     "invalidator": [
-      "FootballMatchReports.csproj"
+      "FootballMatchReports.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about switches by developing a system to report on soccer matches."

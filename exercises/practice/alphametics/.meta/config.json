@@ -18,7 +18,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Alphametics.csproj"
+      "Alphametics.csproj",
+      "global.json"
     ]
   },
   "test_runner": false,

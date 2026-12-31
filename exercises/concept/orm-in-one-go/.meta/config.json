@@ -17,7 +17,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "OrmInOneGo.csproj"
+      "OrmInOneGo.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about the using block by implementing an ORM system."

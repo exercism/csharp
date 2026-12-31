@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Minesweeper.csproj"
+      "Minesweeper.csproj",
+      "global.json"
     ]
   },
   "blurb": "Add the numbers to a minesweeper board."

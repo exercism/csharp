@@ -17,7 +17,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "RemoteControlCleanup.csproj"
+      "RemoteControlCleanup.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about nested types by refactoring a car class."

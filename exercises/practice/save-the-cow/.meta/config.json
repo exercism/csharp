@@ -16,7 +16,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "SaveTheCow.csproj"
+      "SaveTheCow.csproj",
+      "global.json"
     ]
   },
   "blurb": "Implement a word-guessing game."

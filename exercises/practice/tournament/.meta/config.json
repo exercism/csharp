@@ -22,7 +22,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Tournament.csproj"
+      "Tournament.csproj",
+      "global.json"
     ]
   },
   "blurb": "Tally the results of a small football competition."

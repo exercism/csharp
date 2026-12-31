@@ -43,7 +43,7 @@ $projectFile = "${exerciseDir}/${ExerciseName}.csproj"
 & dotnet add $projectFile package Microsoft.NET.Test.Sdk --version 18.11.1
 
 # Remove and update files
-Remove-Item -Path "global.json"
+Copy-Item -Path "global.json" -Destination "${exerciseDir}/global.json" -Force
 Remove-Item -Path "${exerciseDir}/xunit.runner.json"
 Remove-Item -Path "${exerciseDir}/UnitTest1.cs"
 (Get-Content -Path ".editorconfig") -Replace "\[\*\.cs\]", "[${exerciseName}.cs]" | Set-Content -Path "${exerciseDir}/.editorconfig"

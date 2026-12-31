@@ -17,7 +17,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "DeveloperPrivileges.csproj"
+      "DeveloperPrivileges.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about object initialisers by adding functionality to an authentication system."

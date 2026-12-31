@@ -18,7 +18,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Pangram.csproj"
+      "Pangram.csproj",
+      "global.json"
     ]
   },
   "blurb": "Determine whether a phrase uses every letter in the Latin alphabet.",

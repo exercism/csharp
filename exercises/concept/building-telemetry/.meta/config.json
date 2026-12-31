@@ -17,7 +17,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "BuildingTelemetry.csproj"
+      "BuildingTelemetry.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about parameter modifiers by adding telemetry to a car."

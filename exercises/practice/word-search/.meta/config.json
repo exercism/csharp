@@ -20,7 +20,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "WordSearch.csproj"
+      "WordSearch.csproj",
+      "global.json"
     ]
   },
   "blurb": "Create a program to solve a word search puzzle."

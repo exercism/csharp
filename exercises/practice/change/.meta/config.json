@@ -21,7 +21,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Change.csproj"
+      "Change.csproj",
+      "global.json"
     ]
   },
   "blurb": "Correctly determine change to be given using the least number of coins.",

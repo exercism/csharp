@@ -22,7 +22,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Leap.csproj"
+      "Leap.csproj",
+      "global.json"
     ]
   },
   "blurb": "Determine whether a given year is a leap year.",

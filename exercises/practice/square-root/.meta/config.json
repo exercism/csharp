@@ -13,7 +13,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "SquareRoot.csproj"
+      "SquareRoot.csproj",
+      "global.json"
     ]
   },
   "blurb": "Given a natural radicand, return its square root.",

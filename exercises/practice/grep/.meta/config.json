@@ -18,7 +18,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Grep.csproj"
+      "Grep.csproj",
+      "global.json"
     ]
   },
   "blurb": "Search files for lines matching a pattern.",

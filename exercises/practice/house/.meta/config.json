@@ -18,7 +18,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "House.csproj"
+      "House.csproj",
+      "global.json"
     ]
   },
   "blurb": "Output the nursery rhyme 'This is the House that Jack Built'.",

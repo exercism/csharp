@@ -21,7 +21,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Anagram.csproj"
+      "Anagram.csproj",
+      "global.json"
     ]
   },
   "blurb": "Find the words that use the same letters as another word.",

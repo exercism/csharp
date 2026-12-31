@@ -13,7 +13,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "LogAnalysis.csproj"
+      "LogAnalysis.csproj",
+      "global.json"
     ]
   },
   "icon": "log-levels",

@@ -18,7 +18,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "ReverseString.csproj"
+      "ReverseString.csproj",
+      "global.json"
     ]
   },
   "blurb": "Reverse a given string.",

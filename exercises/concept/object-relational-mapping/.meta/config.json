@@ -18,7 +18,8 @@
     ],
     "invalidator": [
       "Database.cs",
-      "ObjectRelationalMapping.csproj"
+      "ObjectRelationalMapping.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about the IDisposable interface by implementing an ORM system."

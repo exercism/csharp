@@ -23,7 +23,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "CryptoSquare.csproj"
+      "CryptoSquare.csproj",
+      "global.json"
     ]
   },
   "blurb": "Implement the classic method for composing secret messages called a square code.",

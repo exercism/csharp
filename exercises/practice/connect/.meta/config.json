@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Connect.csproj"
+      "Connect.csproj",
+      "global.json"
     ]
   },
   "blurb": "Compute the result for a game of Hex / Polygon."

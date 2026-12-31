@@ -20,7 +20,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "NthPrime.csproj"
+      "NthPrime.csproj",
+      "global.json"
     ]
   },
   "blurb": "Given a number n, determine what the nth prime is.",

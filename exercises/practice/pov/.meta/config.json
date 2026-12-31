@@ -18,7 +18,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Pov.csproj"
+      "Pov.csproj",
+      "global.json"
     ]
   },
   "blurb": "Reparent a graph on a selected node.",

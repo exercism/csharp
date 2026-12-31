@@ -18,7 +18,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "Transpose.csproj"
+      "Transpose.csproj",
+      "global.json"
     ]
   },
   "blurb": "Take input text and output it transposed.",

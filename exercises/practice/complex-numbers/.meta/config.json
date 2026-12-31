@@ -19,7 +19,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "ComplexNumbers.csproj"
+      "ComplexNumbers.csproj",
+      "global.json"
     ]
   },
   "blurb": "Implement complex numbers.",

@@ -18,7 +18,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "React.csproj"
+      "React.csproj",
+      "global.json"
     ]
   },
   "blurb": "Implement a basic reactive system."

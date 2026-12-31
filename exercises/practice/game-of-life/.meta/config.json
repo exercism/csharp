@@ -13,7 +13,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "GameOfLife.csproj"
+      "GameOfLife.csproj",
+      "global.json"
     ]
   },
   "blurb": "Implement Conway's Game of Life.",

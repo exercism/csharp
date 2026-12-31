@@ -16,7 +16,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "BirdWatcher.csproj"
+      "BirdWatcher.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about arrays by keeping track of how many birds visit your garden."

@@ -23,7 +23,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "TwelveDays.csproj"
+      "TwelveDays.csproj",
+      "global.json"
     ]
   },
   "blurb": "Output the lyrics to 'The Twelve Days of Christmas'.",

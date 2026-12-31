@@ -15,7 +15,8 @@
       ".meta/Exemplar.cs"
     ],
     "invalidator": [
-      "InterestIsInteresting.csproj"
+      "InterestIsInteresting.csproj",
+      "global.json"
     ]
   },
   "blurb": "Learn about floating point numbers by adding interest to savings accounts."

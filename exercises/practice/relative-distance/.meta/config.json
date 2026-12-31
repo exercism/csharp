@@ -13,7 +13,8 @@
       ".meta/Example.cs"
     ],
     "invalidator": [
-      "RelativeDistance.csproj"
+      "RelativeDistance.csproj",
+      "global.json"
     ]
   },
   "blurb": "Given a family tree, calculate the degree of separation.",
